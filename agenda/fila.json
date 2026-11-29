@@ -1364,7 +1364,8 @@
       "imagens": [
         "stories/fotos/bom-dia-cupom.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18157526188539286"
     },
     {
       "id": "2026-11-30-06:53-story-bom-dia-filme",
