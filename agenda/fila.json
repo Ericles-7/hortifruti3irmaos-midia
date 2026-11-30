@@ -1375,7 +1375,8 @@
       "imagens": [
         "stories/fotos/bom-dia-filme.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18111217469340248"
     },
     {
       "id": "2026-11-30-08:53-story-lupa-maca",
