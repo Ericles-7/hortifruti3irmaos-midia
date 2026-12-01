@@ -1425,7 +1425,8 @@
       "imagens": [
         "stories/fotos/dezembro.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18198815845397064"
     },
     {
       "id": "2026-12-01-08:53-story-lupa-tangerina",
