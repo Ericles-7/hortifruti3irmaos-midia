@@ -1484,36 +1484,6 @@
       "media_id": "18136128106685867"
     },
     {
-      "id": "2026-12-03-06:53-story-bom-dia-polaroid",
-      "data": "2026-12-03",
-      "hora": "06:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/bom-dia-polaroid.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2026-12-03-08:53-story-dica-batata",
-      "data": "2026-12-03",
-      "hora": "08:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/dica-batata.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2026-12-03-10:53-story-zap-2",
-      "data": "2026-12-03",
-      "hora": "10:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/zap-2.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
       "id": "2026-12-03-11:25-story-bom-dia-letras-caju",
       "data": "2026-12-03",
       "hora": "11:25",
