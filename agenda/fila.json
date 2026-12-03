@@ -1491,7 +1491,8 @@
       "imagens": [
         "stories/fotos/bom-dia-letras-caju.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18142764262757600"
     },
     {
       "id": "2026-12-04-06:53-story-sextou-lista-caju",
