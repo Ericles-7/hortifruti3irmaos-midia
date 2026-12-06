@@ -1542,7 +1542,7 @@
       "hora": "05:57",
       "video": "reels/feira-sabado.mp4",
       "capa": "reels/feira-sabado-capa.jpg",
-      "commit": "PREENCHER",
+      "commit": "9297f08d7a6d0a4ae6d2ca46a443c2ff6f7d366a",
       "status": "aguardando",
       "legenda": "Amanhã é sábado, dia de feira no Hortifruti 3 Irmãos! 🧺🍓\nCaju, morango (só sexta e sábado!), uva verde, tangerina, maçã e melão, tudo de pertinho, do jeitinho que tá na banca.\nSábado aberto das 4h às 15h. Vem cedo escolher ou peça pelo Zap que a gente separa.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nO que vai primeiro pra sua sacola? Comenta aqui 👇\n#FeiraDeSábado #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     },
@@ -1614,7 +1614,7 @@
       "imagens": [
         "stories/fotos/bom-dia-filme-2.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-07-08:53-story-lupa-uva-verde",
@@ -1624,7 +1624,7 @@
       "imagens": [
         "stories/fotos/lupa-uva-verde.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-07-10:53-story-esse-ou-esse-caju",
@@ -1634,7 +1634,7 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-caju.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-07-05:57-carrossel-d01-cestas",
@@ -1649,7 +1649,7 @@
         "d01-cestas-5.jpg"
       ],
       "legenda": "Não sabe o que levar essa semana? 🧺 A gente montou 3 cestas com o que tem de mais bonito na banca do Hortifruti 3 Irmãos.\nSalada de frutas da ceia, suco da tarde e almoço de domingo: tudo escolhido a dedo. Arrasta pro lado 👉\nGostou de alguma? Passe aqui ou mande o número da cesta no Zap que a gente separa.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nQual cesta é a sua cara: 1, 2 ou 3? Comenta aqui 👇\n#CestaDaSemana #Uiraúna #Hortifruti3Irmãos #FeiraFresca",
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-08-06:53-story-bom-dia-letras-uva",
@@ -1659,7 +1659,7 @@
       "imagens": [
         "stories/fotos/bom-dia-letras-uva.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-08-08:53-story-lupa-melao",
@@ -1669,7 +1669,7 @@
       "imagens": [
         "stories/fotos/lupa-melao.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-08-10:53-story-etiqueta-caju",
@@ -1679,7 +1679,7 @@
       "imagens": [
         "stories/fotos/etiqueta-caju.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-09-06:53-story-bom-dia-cupom-2",
@@ -1689,7 +1689,7 @@
       "imagens": [
         "stories/fotos/bom-dia-cupom-2.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-09-08:53-story-natal-faltam-16",
@@ -1699,7 +1699,7 @@
       "imagens": [
         "stories/fotos/natal-faltam-16.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-09-10:53-story-mosaico-frutas2",
@@ -1709,7 +1709,7 @@
       "imagens": [
         "stories/fotos/mosaico-frutas2.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-10-06:53-story-quinta-chegou-repolho",
@@ -1719,7 +1719,7 @@
       "imagens": [
         "stories/fotos/quinta-chegou-repolho.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-10-08:53-story-lupa-repolho",
@@ -1729,7 +1729,7 @@
       "imagens": [
         "stories/fotos/lupa-repolho.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-10-10:53-story-mosaico-verde",
@@ -1739,7 +1739,7 @@
       "imagens": [
         "stories/fotos/mosaico-verde.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-10-05:57-carrossel-q06-catalogo",
@@ -1756,7 +1756,7 @@
         "q06-catalogo-7.jpg"
       ],
       "legenda": "QUINTOU! 🥬 Chegou verdura nova no Hortifruti 3 Irmãos, e hoje ela ganhou catálogo.\nRepolho verde e roxo, alface, coentro, pimentão e jerimum, com dica de como usar cada um. Arrasta pro lado 👉\nPasse aqui ou peça pelo Zap que a gente separa a mais fresquinha pra você.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nQual verdura não pode faltar no seu almoço? Comenta aqui 👇\n#QuintaDaVerdura #Uiraúna #Hortifruti3Irmãos #FeiraFresca",
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-11-06:53-story-sextou-lista",
@@ -1766,7 +1766,7 @@
       "imagens": [
         "stories/fotos/sextou-lista.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-11-08:53-story-esse-ou-esse-uva",
@@ -1776,7 +1776,7 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-uva.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-11-10:53-story-lupa-morango",
@@ -1786,7 +1786,7 @@
       "imagens": [
         "stories/fotos/lupa-morango.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-11-05:57-reel-raio-x-2",
@@ -1795,8 +1795,8 @@
       "hora": "05:57",
       "video": "reels/raio-x-2.mp4",
       "capa": "reels/raio-x-2-capa.jpg",
-      "commit": "PREENCHER",
-      "status": "aguardando",
+      "commit": "9297f08d7a6d0a4ae6d2ca46a443c2ff6f7d366a",
+      "status": "pendente",
       "legenda": "Raio-X da fruta, parte 2 🔍 No Hortifruti 3 Irmãos só vai pra banca o que passa nesse teste.\nCaju, uva roxa, mamão, morango (só sexta e sábado!), maçã e melão, cada um olhado de pertinho.\nSábado aberto das 4h às 15h. Passe aqui ou peça pelo Zap que a gente separa.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nQual fruta você quer ver no próximo raio-x? Comenta aqui 👇\n#RaioXDaFruta #SextaESábado #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     },
     {
@@ -1807,7 +1807,7 @@
       "imagens": [
         "stories/fotos/sabado-placa.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-12-08:53-story-esse-ou-esse-morango",
@@ -1817,7 +1817,7 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-morango.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-12-10:53-story-mosaico",
@@ -1827,7 +1827,7 @@
       "imagens": [
         "stories/fotos/mosaico.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-13-06:53-story-bom-dia-letras-maca",
@@ -1837,7 +1837,7 @@
       "imagens": [
         "stories/fotos/bom-dia-letras-maca.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-13-08:53-story-natal-faltam-12",
@@ -1847,7 +1847,7 @@
       "imagens": [
         "stories/fotos/natal-faltam-12.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-13-10:53-story-lupa-tangerina",
@@ -1857,7 +1857,7 @@
       "imagens": [
         "stories/fotos/lupa-tangerina.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-14-06:53-story-bom-dia-filme-3",
@@ -1867,7 +1867,7 @@
       "imagens": [
         "stories/fotos/bom-dia-filme-3.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-14-08:53-story-lupa-caju",
@@ -1877,7 +1877,7 @@
       "imagens": [
         "stories/fotos/lupa-caju.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-14-10:53-story-etiqueta-uva",
@@ -1887,7 +1887,7 @@
       "imagens": [
         "stories/fotos/etiqueta-uva.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-14-05:57-carrossel-s04-revista-dez",
@@ -1903,7 +1903,7 @@
         "s04-revista-dez-6.jpg"
       ],
       "legenda": "Saiu a Revista 3 Irmãos, edição de dezembro! 📰 Na capa, ele: o caju, a fruta da estação.\nCaju, uva roxa, melão amarelo e tangerina chegaram hoje e já estão na banca. Folheia pro lado 👉\nFruta que chega na segunda some rapidinho: passe aqui ou peça pelo Zap que a gente separa.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nQual fruta merece a capa da próxima edição? Comenta aqui 👇\n#SegundaDaFruta #Uiraúna #Hortifruti3Irmãos #FeiraFresca",
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-15-06:53-story-bom-dia-letras",
@@ -1913,7 +1913,7 @@
       "imagens": [
         "stories/fotos/bom-dia-letras.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-15-08:53-story-lupa-maca",
@@ -1923,7 +1923,7 @@
       "imagens": [
         "stories/fotos/lupa-maca.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-15-10:53-story-etiqueta-melao",
@@ -1933,7 +1933,7 @@
       "imagens": [
         "stories/fotos/etiqueta-melao.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-16-06:53-story-bom-dia-cupom",
@@ -1943,7 +1943,7 @@
       "imagens": [
         "stories/fotos/bom-dia-cupom.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-16-08:53-story-natal-faltam-9",
@@ -1953,7 +1953,7 @@
       "imagens": [
         "stories/fotos/natal-faltam-9.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-16-10:53-story-esse-ou-esse-caju",
@@ -1963,7 +1963,7 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-caju.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-17-06:53-story-natal-faltam-8",
@@ -1973,7 +1973,7 @@
       "imagens": [
         "stories/fotos/natal-faltam-8.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-17-08:53-story-lupa-uva",
@@ -1983,7 +1983,7 @@
       "imagens": [
         "stories/fotos/lupa-uva.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-17-10:53-story-mosaico-frutas2",
@@ -1993,7 +1993,7 @@
       "imagens": [
         "stories/fotos/mosaico-frutas2.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-17-05:57-carrossel-d02-ceia",
@@ -2008,7 +2008,7 @@
         "d02-ceia-5.jpg"
       ],
       "legenda": "Falta uma semana pro Natal! 🎄 Pra ninguém esquecer nada, o Hortifruti 3 Irmãos fez a lista da ceia.\nFrutas da mesa, salada e sobremesa: salva esse post e leva no dia da feira. Arrasta pro lado 👉\nSe preferir, manda a lista pelo Zap e passa pra buscar com tudo escolhido a dedo.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nO que não pode faltar na sua ceia? Comenta aqui 👇\n#CeiaDeNatal #Uiraúna #Hortifruti3Irmãos #FeiraFresca",
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-18-06:53-story-sextou-lista-caju",
@@ -2018,7 +2018,7 @@
       "imagens": [
         "stories/fotos/sextou-lista-caju.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-18-08:53-story-lupa-morango",
@@ -2028,7 +2028,7 @@
       "imagens": [
         "stories/fotos/lupa-morango.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-18-10:53-story-esse-ou-esse-uva",
@@ -2038,7 +2038,7 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-uva.jpg"
       ],
-      "status": "aguardando"
+      "status": "pendente"
     },
     {
       "id": "2026-12-18-05:57-reel-feira-natal",
@@ -2047,8 +2047,8 @@
       "hora": "05:57",
       "video": "reels/feira-natal.mp4",
       "capa": "reels/feira-natal-capa.jpg",
-      "commit": "PREENCHER",
-      "status": "aguardando",
+      "commit": "9297f08d7a6d0a4ae6d2ca46a443c2ff6f7d366a",
+      "status": "pendente",
       "legenda": "Sábado é a feira da ceia de Natal no Hortifruti 3 Irmãos! 🎄🍇\nUva roxa, maçã, morango, melão, uva-passa e caju: a mesa farta começa na nossa banca.\nSábado aberto das 4h às 15h. Vem cedo escolher ou manda sua lista pelo Zap que a gente separa.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nQual fruta não pode faltar na sua ceia? Comenta aqui 👇\n#CeiaDeNatal #FeiraDeSábado #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     }
   ]
