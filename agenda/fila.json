@@ -1625,7 +1625,8 @@
       "imagens": [
         "stories/fotos/lupa-uva-verde.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17917859427558851"
     },
     {
       "id": "2026-12-07-10:53-story-esse-ou-esse-caju",
