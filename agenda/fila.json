@@ -1636,7 +1636,8 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-caju.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18139401145733352"
     },
     {
       "id": "2026-12-07-05:57-carrossel-d01-cestas",
