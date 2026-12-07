@@ -1614,7 +1614,8 @@
       "imagens": [
         "stories/fotos/bom-dia-filme-2.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18383892472213481"
     },
     {
       "id": "2026-12-07-08:53-story-lupa-uva-verde",
