@@ -1685,7 +1685,8 @@
       "imagens": [
         "stories/fotos/etiqueta-caju.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18104563925659617"
     },
     {
       "id": "2026-12-09-06:53-story-bom-dia-cupom-2",
