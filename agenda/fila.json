@@ -1663,7 +1663,8 @@
       "imagens": [
         "stories/fotos/bom-dia-letras-uva.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18173290048487279"
     },
     {
       "id": "2026-12-08-08:53-story-lupa-melao",
