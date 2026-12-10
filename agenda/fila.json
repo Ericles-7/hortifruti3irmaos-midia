@@ -1729,7 +1729,8 @@
       "imagens": [
         "stories/fotos/quinta-chegou-repolho.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18144739798622781"
     },
     {
       "id": "2026-12-10-08:53-story-lupa-repolho",
