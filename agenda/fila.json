@@ -1751,7 +1751,8 @@
       "imagens": [
         "stories/fotos/mosaico-verde.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18583249753075180"
     },
     {
       "id": "2026-12-10-05:57-carrossel-q06-catalogo",
