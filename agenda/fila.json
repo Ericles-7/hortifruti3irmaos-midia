@@ -1740,7 +1740,8 @@
       "imagens": [
         "stories/fotos/lupa-repolho.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18083154470752035"
     },
     {
       "id": "2026-12-10-10:53-story-mosaico-verde",
