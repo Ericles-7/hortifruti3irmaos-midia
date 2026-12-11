@@ -1791,7 +1791,8 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-uva.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18092142911301612"
     },
     {
       "id": "2026-12-11-10:53-story-lupa-morango",
