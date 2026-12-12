@@ -1847,7 +1847,8 @@
       "imagens": [
         "stories/fotos/mosaico.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18130630567904771"
     },
     {
       "id": "2026-12-13-06:53-story-bom-dia-letras-maca",
