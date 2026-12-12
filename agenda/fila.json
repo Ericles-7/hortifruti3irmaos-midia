@@ -1825,7 +1825,8 @@
       "imagens": [
         "stories/fotos/sabado-placa.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18115387154231971"
     },
     {
       "id": "2026-12-12-08:53-story-esse-ou-esse-morango",
