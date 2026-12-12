@@ -1836,7 +1836,8 @@
       "imagens": [
         "stories/fotos/esse-ou-esse-morango.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18024763739955912"
     },
     {
       "id": "2026-12-12-10:53-story-mosaico",
