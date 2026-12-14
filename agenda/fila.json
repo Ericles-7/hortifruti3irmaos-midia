@@ -1902,7 +1902,8 @@
       "imagens": [
         "stories/fotos/lupa-caju.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18102494639409886"
     },
     {
       "id": "2026-12-14-10:53-story-etiqueta-uva",
