@@ -1891,7 +1891,8 @@
       "imagens": [
         "stories/fotos/bom-dia-filme-3.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18100568960161160"
     },
     {
       "id": "2026-12-14-08:53-story-lupa-caju",
