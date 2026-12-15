@@ -1941,7 +1941,8 @@
       "imagens": [
         "stories/fotos/bom-dia-letras.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18432221347159867"
     },
     {
       "id": "2026-12-15-08:53-story-lupa-maca",
