@@ -1974,7 +1974,8 @@
       "imagens": [
         "stories/fotos/bom-dia-cupom.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18402203938165102"
     },
     {
       "id": "2026-12-16-08:53-story-natal-faltam-9",
