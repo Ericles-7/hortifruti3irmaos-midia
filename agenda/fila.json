@@ -2267,9 +2267,9 @@
       "status": "pendente"
     },
     {
-      "id": "2026-12-25-08:53-story-natal-oferta-morango",
+      "id": "2026-12-25-06:53-story-natal-oferta-morango",
       "data": "2026-12-25",
-      "hora": "08:53",
+      "hora": "06:53",
       "tipo": "story",
       "imagens": [
         "stories/fotos/natal-oferta-morango.jpg"
@@ -2587,12 +2587,12 @@
       "status": "pendente"
     },
     {
-      "id": "2027-01-01-08:53-story-ano-oferta-morango",
+      "id": "2027-01-01-08:53-story-ano-morango-amanha",
       "data": "2027-01-01",
       "hora": "08:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-oferta-morango.jpg"
+        "stories/fotos/ano-morango-amanha.jpg"
       ],
       "status": "pendente"
     },
