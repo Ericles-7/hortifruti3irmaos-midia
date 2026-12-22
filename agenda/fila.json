@@ -2171,6 +2171,16 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-23-10:53-story-natal-ceia-ameixa-seca",
+      "data": "2026-12-23",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-ceia-ameixa-seca.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-23-05:57-carrossel-n03-ceia",
       "data": "2026-12-23",
       "hora": "05:57",
@@ -2183,7 +2193,7 @@
         "n03-ceia-5.jpg"
       ],
       "legenda": "O especial da ceia tá na banca! 🎄\nMassa puba pro bolo, uva-passa pro arroz, ameixa seca pro pudim e ameixa fresca pra fruteira, tudo com preço especial na loja. Arrasta pro lado 👉\nPasse no Hortifruti 3 Irmãos ou peça pelo Zap que a gente separa.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\nUva-passa no arroz: sim ou não? Comenta aqui 👇\n#CeiaDeNatal #Uiraúna #Hortifruti3Irmãos #FeiraFresca",
-      "status": "pendente"
+      "status": "pausado"
     },
     {
       "id": "2026-12-24-06:53-story-natal-vespera",
@@ -2212,6 +2222,16 @@
       "tipo": "story",
       "imagens": [
         "stories/fotos/natal-ceia-puba.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-24-10:53-story-natal-ceia-ameixa",
+      "data": "2026-12-24",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-ceia-ameixa.jpg"
       ],
       "status": "pendente"
     },
@@ -2257,7 +2277,7 @@
         "n02-feliz-natal-3.jpg"
       ],
       "legenda": "Feliz Natal, Uiraúna! 🎄✨\nQue não falte fruta na mesa, nem gente querida em volta dela. Obrigado por mais um ano com a gente.\nCom carinho, toda a família do Hortifruti 3 Irmãos 💚\n#FelizNatal #Uiraúna #Hortifruti3Irmãos",
-      "status": "pendente"
+      "status": "pausado"
     },
     {
       "id": "2026-12-26-06:53-story-natal-sabado",
@@ -2418,7 +2438,7 @@
         "n05-feliz-2027-4.jpg"
       ],
       "legenda": "Feliz 2027, Uiraúna! 🎆🍇\nQue o ano novo venha doce e farto como uma boa feira. Obrigado por cada visita e cada lista no Zap em 2026.\nCom carinho, toda a família do Hortifruti 3 Irmãos 💚\n#FelizAnoNovo #Uiraúna #Hortifruti3Irmãos",
-      "status": "pendente"
+      "status": "pausado"
     },
     {
       "id": "2027-01-02-06:53-story-ano-sabado",
