@@ -2124,6 +2124,16 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-22-17:53-story-natal-lista-ceia",
+      "data": "2026-12-22",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-lista-ceia.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-22-05:57-carrossel-n01-ofertas-natal",
       "data": "2026-12-22",
       "hora": "05:57",
@@ -2161,22 +2171,22 @@
       "status": "pendente"
     },
     {
-      "id": "2026-12-23-10:53-story-natal-oferta-melao",
-      "data": "2026-12-23",
-      "hora": "10:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/natal-oferta-melao.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
       "id": "2026-12-23-10:53-story-natal-ceia-ameixa-seca",
       "data": "2026-12-23",
       "hora": "10:53",
       "tipo": "story",
       "imagens": [
         "stories/fotos/natal-ceia-ameixa-seca.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-23-17:53-story-natal-amanha-24",
+      "data": "2026-12-23",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-amanha-24.jpg"
       ],
       "status": "pendente"
     },
@@ -2206,19 +2216,9 @@
       "status": "pendente"
     },
     {
-      "id": "2026-12-24-08:53-story-natal-oferta-tangerina",
+      "id": "2026-12-24-08:53-story-natal-ceia-puba",
       "data": "2026-12-24",
       "hora": "08:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/natal-oferta-tangerina.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2026-12-24-10:53-story-natal-ceia-puba",
-      "data": "2026-12-24",
-      "hora": "10:53",
       "tipo": "story",
       "imagens": [
         "stories/fotos/natal-ceia-puba.jpg"
@@ -2236,13 +2236,23 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-24-17:53-story-natal-boa-ceia",
+      "data": "2026-12-24",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-boa-ceia.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-24-05:57-reel-vespera-natal",
       "data": "2026-12-24",
       "tipo": "reel",
       "hora": "05:57",
       "video": "reels/vespera-natal.mp4",
       "capa": "reels/vespera-natal-capa.jpg",
-      "commit": "3d4cf1a6df4178726ab1a592b931cd7dc50f222d",
+      "commit": "baa155c6b99ca250a25cf16a6c186b9d9fe9f934",
       "status": "pendente",
       "legenda": "Ofertas de Natal no Hortifruti 3 Irmãos! 🎄🍇\nUva roxa, uva verde, maçã, melão, tangerina e uva-passa com preço especial na loja.\nFaltou alguma coisa pra ceia? Passe na loja ou mande sua lista no Zap.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\n#CeiaDeNatal #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     },
@@ -2263,6 +2273,26 @@
       "tipo": "story",
       "imagens": [
         "stories/fotos/natal-oferta-morango.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-25-10:53-story-natal-ideia-salada",
+      "data": "2026-12-25",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-ideia-salada.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-25-17:53-story-natal-amanha-sabado",
+      "data": "2026-12-25",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-amanha-sabado.jpg"
       ],
       "status": "pendente"
     },
@@ -2300,12 +2330,62 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-26-10:53-story-ano-oferta-uva-roxa",
+      "data": "2026-12-26",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-oferta-uva-roxa.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-26-17:53-story-ano-duelo-uvas",
+      "data": "2026-12-26",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-duelo-uvas.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-27-06:53-story-ano-faltam-5",
       "data": "2026-12-27",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
         "stories/fotos/ano-faltam-5.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-27-08:53-story-ano-ideia-salada",
+      "data": "2026-12-27",
+      "hora": "08:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-ideia-salada.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-27-10:53-story-ano-oferta-caju",
+      "data": "2026-12-27",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-oferta-caju.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-27-17:53-story-ano-duelo-sobremesa",
+      "data": "2026-12-27",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-duelo-sobremesa.jpg"
       ],
       "status": "pendente"
     },
@@ -2326,6 +2406,26 @@
       "tipo": "story",
       "imagens": [
         "stories/fotos/ano-oferta-melao.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-28-10:53-story-ano-oferta-banana",
+      "data": "2026-12-28",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-oferta-banana.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-28-17:53-story-ano-oferta-ameixa",
+      "data": "2026-12-28",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-oferta-ameixa.jpg"
       ],
       "status": "pendente"
     },
@@ -2366,12 +2466,62 @@
       "status": "pendente"
     },
     {
-      "id": "2026-12-30-06:53-story-ano-doze-uvas",
+      "id": "2026-12-29-10:53-story-ano-ideia-melao",
+      "data": "2026-12-29",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-ideia-melao.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-29-17:53-story-ano-duelo-cafe",
+      "data": "2026-12-29",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-duelo-cafe.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-30-06:53-story-ano-faltam-2",
       "data": "2026-12-30",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
+        "stories/fotos/ano-faltam-2.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-30-08:53-story-ano-doze-uvas",
+      "data": "2026-12-30",
+      "hora": "08:53",
+      "tipo": "story",
+      "imagens": [
         "stories/fotos/ano-doze-uvas.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-30-10:53-story-ano-ideia-uvas",
+      "data": "2026-12-30",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-ideia-uvas.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-30-17:53-story-ano-lista",
+      "data": "2026-12-30",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-lista.jpg"
       ],
       "status": "pendente"
     },
@@ -2396,13 +2546,33 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-31-10:53-story-ano-ultima",
+      "data": "2026-12-31",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-ultima.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2026-12-31-17:53-story-ano-boa-virada",
+      "data": "2026-12-31",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-boa-virada.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-31-05:57-reel-virada-2027",
       "data": "2026-12-31",
       "tipo": "reel",
       "hora": "05:57",
       "video": "reels/virada-2027.mp4",
       "capa": "reels/virada-2027-capa.jpg",
-      "commit": "3d4cf1a6df4178726ab1a592b931cd7dc50f222d",
+      "commit": "baa155c6b99ca250a25cf16a6c186b9d9fe9f934",
       "status": "pendente",
       "legenda": "As frutas da virada tão na banca! 🎆🍇\nUva verde pras 12 da meia-noite, tangerina, melão, maçã e uva roxa com preço especial de Ano Novo na loja.\nPasse no Hortifruti 3 Irmãos ou mande sua lista no Zap.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\n#AnoNovo #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     },
@@ -2423,6 +2593,26 @@
       "tipo": "story",
       "imagens": [
         "stories/fotos/ano-oferta-morango.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-01-10:53-story-ano-ideia-suco",
+      "data": "2027-01-01",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-ideia-suco.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-01-17:53-story-ano-amanha-sabado",
+      "data": "2027-01-01",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-amanha-sabado.jpg"
       ],
       "status": "pendente"
     },
@@ -2457,6 +2647,26 @@
       "tipo": "story",
       "imagens": [
         "stories/fotos/ano-oferta-morango.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-02-10:53-story-ano-oferta-banana",
+      "data": "2027-01-02",
+      "hora": "10:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-oferta-banana.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-02-17:53-story-ano-ideia-vitamina",
+      "data": "2027-01-02",
+      "hora": "17:53",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-ideia-vitamina.jpg"
       ],
       "status": "pendente"
     }
