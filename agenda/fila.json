@@ -2215,32 +2215,32 @@
       "status": "pausado"
     },
     {
-      "id": "2026-12-24-06:53-story-natal-vespera",
+      "id": "2026-12-24-06:53-story-natal-24-teste",
       "data": "2026-12-24",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/natal-vespera.jpg"
+        "stories/fotos/natal-24-teste.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-24-08:53-story-natal-ceia-puba",
+      "id": "2026-12-24-08:53-story-natal-24-queijo",
       "data": "2026-12-24",
       "hora": "08:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/natal-ceia-puba.jpg"
+        "stories/fotos/natal-24-queijo.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-24-10:53-story-natal-ceia-ameixa",
+      "id": "2026-12-24-10:53-story-natal-24-bolo",
       "data": "2026-12-24",
       "hora": "10:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/natal-ceia-ameixa.jpg"
+        "stories/fotos/natal-24-bolo.jpg"
       ],
       "status": "pendente"
     },
