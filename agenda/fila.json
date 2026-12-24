@@ -2255,7 +2255,8 @@
       "imagens": [
         "stories/fotos/natal-boa-ceia.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18117818377881824"
     },
     {
       "id": "2026-12-24-15:00-story-natal-familia",
