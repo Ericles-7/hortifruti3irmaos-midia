@@ -2222,7 +2222,8 @@
       "imagens": [
         "stories/fotos/natal-24-teste.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18082093817772809"
     },
     {
       "id": "2026-12-24-08:53-story-natal-24-queijo",
