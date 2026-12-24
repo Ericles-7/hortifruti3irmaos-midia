@@ -2258,6 +2258,16 @@
       "status": "pendente"
     },
     {
+      "id": "2026-12-24-15:00-story-natal-familia",
+      "data": "2026-12-24",
+      "hora": "15:00",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/natal-familia.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-24-05:57-reel-vespera-natal",
       "data": "2026-12-24",
       "tipo": "reel",
@@ -2269,13 +2279,14 @@
       "legenda": "Ofertas de Natal no Hortifruti 3 Irmãos! 🎄🍇\nUva roxa, uva verde, maçã, melão, tangerina e uva-passa com preço especial na loja.\nFaltou alguma coisa pra ceia? Passe na loja ou mande sua lista no Zap.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\n#CeiaDeNatal #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     },
     {
-      "id": "2026-12-25-03:00-story-natal-familia",
-      "data": "2026-12-25",
-      "hora": "03:00",
-      "tipo": "story",
+      "id": "2026-12-24-15:00-foto-familia-natal-feed",
+      "data": "2026-12-24",
+      "tipo": "foto",
+      "hora": "15:00",
       "imagens": [
-        "stories/fotos/natal-familia.jpg"
+        "stories/familia-natal-feed.jpg"
       ],
+      "legenda": "Feliz Natal, Uiraúna! 🎄\nDa nossa família para a sua: muito amor, união e saúde. Obrigado por fazer parte da nossa história. 💚",
       "status": "pendente"
     },
     {

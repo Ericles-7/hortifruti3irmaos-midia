@@ -75,6 +75,9 @@ def publicar(ig, p, fila):
             esperar_pronto(f)
         container = chamar("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(filhos),
                            caption=p.get("legenda", ""))["id"]
+    elif p["tipo"] == "foto":  # foto única no feed
+        container = chamar("POST", f"{ig}/media", image_url=base + p["imagens"][0],
+                           caption=p.get("legenda", ""))["id"]
     elif p["tipo"] == "reel":
         container = chamar("POST", f"{ig}/media", media_type="REELS", share_to_feed="true",
                            video_url=base_video.format(commit=p["commit"]) + p["video"],
