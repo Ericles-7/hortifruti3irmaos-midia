@@ -2357,7 +2357,8 @@
       "imagens": [
         "stories/fotos/ano-oferta-uva.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18115310363217637"
     },
     {
       "id": "2026-12-26-10:53-story-ano-oferta-uva-roxa",
