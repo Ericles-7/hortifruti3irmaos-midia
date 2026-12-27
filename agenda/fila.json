@@ -2412,7 +2412,8 @@
       "imagens": [
         "stories/fotos/ano-oferta-caju.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17928485802463048"
     },
     {
       "id": "2026-12-27-17:53-story-ano-duelo-sobremesa",
