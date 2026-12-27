@@ -2423,7 +2423,8 @@
       "imagens": [
         "stories/fotos/ano-duelo-sobremesa.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18125659096946077"
     },
     {
       "id": "2026-12-28-06:53-story-ano-oferta-tangerina",
