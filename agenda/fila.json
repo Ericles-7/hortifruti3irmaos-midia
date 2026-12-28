@@ -2445,7 +2445,8 @@
       "imagens": [
         "stories/fotos/ano-oferta-melao.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18117492680130364"
     },
     {
       "id": "2026-12-28-10:53-story-ano-oferta-banana",
