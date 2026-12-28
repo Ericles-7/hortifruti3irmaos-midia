@@ -2488,42 +2488,42 @@
       "media_id": "18349976677277703"
     },
     {
-      "id": "2026-12-29-06:53-story-ano-faltam-3",
+      "id": "2026-12-29-06:53-story-ano-chega-amanha",
       "data": "2026-12-29",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-faltam-3.jpg"
+        "stories/fotos/ano-chega-amanha.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-29-08:53-story-ano-oferta-maca",
+      "id": "2026-12-29-08:53-story-ano-chega-lista",
       "data": "2026-12-29",
       "hora": "08:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-oferta-maca.jpg"
+        "stories/fotos/ano-chega-lista.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-29-10:53-story-ano-ideia-melao",
+      "id": "2026-12-29-10:53-story-ano-chega-reserva",
       "data": "2026-12-29",
       "hora": "10:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-ideia-melao.jpg"
+        "stories/fotos/ano-chega-reserva.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-29-17:53-story-ano-duelo-cafe",
+      "id": "2026-12-29-17:53-story-ano-chega-cedo",
       "data": "2026-12-29",
       "hora": "17:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-duelo-cafe.jpg"
+        "stories/fotos/ano-chega-cedo.jpg"
       ],
       "status": "pendente"
     },
