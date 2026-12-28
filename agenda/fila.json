@@ -2619,42 +2619,12 @@
       "legenda": "As frutas da virada tão na banca! 🎆🍇\nUva verde pras 12 da meia-noite, tangerina, melão, maçã e uva roxa com preço especial de Ano Novo na loja.\nPasse no Hortifruti 3 Irmãos ou mande sua lista no Zap.\n📲 (83) 99937-8165 · 📍 Rua Francisco Euclides Fernandes, 1200 — Uiraúna\n#AnoNovo #Uiraúna #Hortifruti3Irmãos #FeiraFresca"
     },
     {
-      "id": "2027-01-01-06:53-story-ano-bom-dia-2027",
+      "id": "2027-01-01-06:53-story-ano-feliz",
       "data": "2027-01-01",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-bom-dia-2027.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2027-01-01-08:53-story-ano-morango-amanha",
-      "data": "2027-01-01",
-      "hora": "08:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/ano-morango-amanha.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2027-01-01-10:53-story-ano-ideia-suco",
-      "data": "2027-01-01",
-      "hora": "10:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/ano-ideia-suco.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2027-01-01-17:53-story-ano-amanha-sabado",
-      "data": "2027-01-01",
-      "hora": "17:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/ano-amanha-sabado.jpg"
+        "stories/fotos/ano-feliz.jpg"
       ],
       "status": "pendente"
     },
@@ -2673,42 +2643,42 @@
       "status": "pausado"
     },
     {
-      "id": "2027-01-02-06:53-story-ano-sabado",
+      "id": "2027-01-02-05:57-story-ano-feira-fresquinha",
+      "data": "2027-01-02",
+      "hora": "05:57",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-feira-fresquinha.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
+      "id": "2027-01-02-06:53-story-ano-feira-morango",
       "data": "2027-01-02",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-sabado.jpg"
+        "stories/fotos/ano-feira-morango.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2027-01-02-08:53-story-ano-oferta-morango",
+      "id": "2027-01-02-08:53-story-ano-feira-lista",
       "data": "2027-01-02",
       "hora": "08:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-oferta-morango.jpg"
+        "stories/fotos/ano-feira-lista.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2027-01-02-10:53-story-ano-oferta-banana",
+      "id": "2027-01-02-10:53-story-ano-feira-ultima",
       "data": "2027-01-02",
       "hora": "10:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-oferta-banana.jpg"
-      ],
-      "status": "pendente"
-    },
-    {
-      "id": "2027-01-02-17:53-story-ano-ideia-vitamina",
-      "data": "2027-01-02",
-      "hora": "17:53",
-      "tipo": "story",
-      "imagens": [
-        "stories/fotos/ano-ideia-vitamina.jpg"
+        "stories/fotos/ano-feira-ultima.jpg"
       ],
       "status": "pendente"
     }
