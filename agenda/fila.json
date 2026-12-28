@@ -2456,7 +2456,8 @@
       "imagens": [
         "stories/fotos/ano-oferta-banana.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18490580500115106"
     },
     {
       "id": "2026-12-28-17:53-story-ano-oferta-ameixa",
