@@ -2434,7 +2434,8 @@
       "imagens": [
         "stories/fotos/ano-oferta-tangerina.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18056754812821310"
     },
     {
       "id": "2026-12-28-08:53-story-ano-oferta-melao",
