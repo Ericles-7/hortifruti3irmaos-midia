@@ -2517,7 +2517,8 @@
       "imagens": [
         "stories/fotos/ano-chega-reserva.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18065117438810089"
     },
     {
       "id": "2026-12-29-17:53-story-ano-chega-cedo",
