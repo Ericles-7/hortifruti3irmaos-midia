@@ -2495,7 +2495,8 @@
       "imagens": [
         "stories/fotos/ano-chega-amanha.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17983774371157005"
     },
     {
       "id": "2026-12-29-08:53-story-ano-chega-lista",
