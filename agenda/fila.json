@@ -2506,7 +2506,8 @@
       "imagens": [
         "stories/fotos/ano-chega-lista.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18145512277661467"
     },
     {
       "id": "2026-12-29-10:53-story-ano-chega-reserva",
