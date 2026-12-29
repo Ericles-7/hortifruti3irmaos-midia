@@ -2528,7 +2528,8 @@
       "imagens": [
         "stories/fotos/ano-chega-cedo.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18132723019930882"
     },
     {
       "id": "2026-12-30-06:53-story-ano-faltam-2",
