@@ -2539,7 +2539,8 @@
       "imagens": [
         "stories/fotos/ano-faltam-2.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17999346381066447"
     },
     {
       "id": "2026-12-30-08:53-story-ano-doze-uvas",
