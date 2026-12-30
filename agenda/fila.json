@@ -2572,7 +2572,8 @@
       "imagens": [
         "stories/fotos/ano-lista.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18114517055263013"
     },
     {
       "id": "2026-12-31-06:53-story-ano-faltam-1",
