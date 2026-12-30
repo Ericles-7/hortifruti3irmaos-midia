@@ -2576,32 +2576,32 @@
       "media_id": "18114517055263013"
     },
     {
-      "id": "2026-12-31-06:53-story-ano-faltam-1",
+      "id": "2026-12-31-06:53-story-ano-novas-chegou",
       "data": "2026-12-31",
       "hora": "06:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-faltam-1.jpg"
+        "stories/fotos/ano-novas-chegou.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-31-08:53-story-ano-oferta-uva",
+      "id": "2026-12-31-08:53-story-ano-novas-melancia",
       "data": "2026-12-31",
       "hora": "08:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-oferta-uva.jpg"
+        "stories/fotos/ano-novas-melancia.jpg"
       ],
       "status": "pendente"
     },
     {
-      "id": "2026-12-31-10:53-story-ano-ultima",
+      "id": "2026-12-31-10:53-story-ano-novas-abacaxi",
       "data": "2026-12-31",
       "hora": "10:53",
       "tipo": "story",
       "imagens": [
-        "stories/fotos/ano-ultima.jpg"
+        "stories/fotos/ano-novas-abacaxi.jpg"
       ],
       "status": "pendente"
     },
