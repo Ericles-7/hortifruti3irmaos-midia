@@ -2605,7 +2605,8 @@
       "imagens": [
         "stories/fotos/ano-novas-abacaxi.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18133295809879660"
     },
     {
       "id": "2026-12-31-18:00-story-ano-feliz-2027",
