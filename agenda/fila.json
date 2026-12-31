@@ -2583,7 +2583,8 @@
       "imagens": [
         "stories/fotos/ano-novas-chegou.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18132866572913246"
     },
     {
       "id": "2026-12-31-08:53-story-ano-novas-melancia",
