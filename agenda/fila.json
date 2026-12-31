@@ -2594,7 +2594,8 @@
       "imagens": [
         "stories/fotos/ano-novas-melancia.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "17923933092538786"
     },
     {
       "id": "2026-12-31-10:53-story-ano-novas-abacaxi",
