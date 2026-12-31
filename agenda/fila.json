@@ -2620,6 +2620,16 @@
       "media_id": "18168653599453683"
     },
     {
+      "id": "2026-12-31-18:26-story-ano-feliz-dono",
+      "data": "2026-12-31",
+      "hora": "18:26",
+      "tipo": "story",
+      "imagens": [
+        "stories/fotos/ano-feliz-dono.jpg"
+      ],
+      "status": "pendente"
+    },
+    {
       "id": "2026-12-31-05:57-reel-virada-2027",
       "data": "2026-12-31",
       "tipo": "reel",
