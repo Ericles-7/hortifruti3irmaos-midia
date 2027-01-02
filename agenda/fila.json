@@ -2663,7 +2663,8 @@
       "imagens": [
         "stories/fotos/ano-feira-fresquinha.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18125528569953795"
     },
     {
       "id": "2027-01-02-06:53-story-ano-feira-morango",
