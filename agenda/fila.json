@@ -2685,7 +2685,8 @@
       "imagens": [
         "stories/fotos/ano-feira-lista.jpg"
       ],
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18225829828348936"
     },
     {
       "id": "2027-01-02-10:53-story-ano-feira-ultima",
